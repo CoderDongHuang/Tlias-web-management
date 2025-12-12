@@ -1,0 +1,19 @@
+# 忽略本地配置文件
+application-local.yml
+application-dev.yml
+*.properties
+*.yml
+
+# 忽略 IDE 文件
+.idea/
+*.iml
+.vscode/
+
+# 忽略编译输出
+target/
+out/
+build/
+
+# 忽略日志
+logs/
+*.log
